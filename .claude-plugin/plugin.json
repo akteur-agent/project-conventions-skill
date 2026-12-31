@@ -1,7 +1,7 @@
 {
   "name": "project-conventions",
   "displayName": "Project Conventions",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "General software project guidance for onboarding, Git, engineering, applications, integrations, operations, and releases.",
   "author": {
     "name": "dablincx",
