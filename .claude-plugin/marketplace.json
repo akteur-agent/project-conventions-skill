@@ -9,7 +9,7 @@
     {
       "name": "project-conventions",
       "source": ".",
-      "description": "General software project conventions covering setup, implementation, security, operations, and releases.",
+      "description": "General software project guidance for onboarding, Git, engineering, applications, integrations, operations, and releases.",
       "author": {
         "name": "dablincx",
         "url": "https://github.com/dablincx/project-conventions-skill"
