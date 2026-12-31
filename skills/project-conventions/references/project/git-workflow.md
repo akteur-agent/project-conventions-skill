@@ -17,13 +17,14 @@ Read when inspecting repository state, creating branches, staging, committing, o
 - Do not amend, reset, rebase shared commits, force-push, or otherwise rewrite history unless explicitly requested and permitted by policy.
 - A rejected push is not permission to rebase or retry with a different workflow. Inspect the rejection and ask before changing history or remote state.
 - Resolve conflicts by understanding both sides and surrounding intent. Do not automatically choose “ours” or “theirs.” If semantics are unclear, preserve the conflict and ask.
+- When a change is complete, the agent may proactively offer to commit and/or push it. State which action is proposed and include a suggested commit message. Wait for the user's approval before staging, committing, or pushing unless that exact action was already authorized and repository policy permits it.
 
 ## Stage and commit
 
 - Stage only intended files where practical rather than blindly staging the whole working tree. Review the staged file list and diff before committing.
 - Exclude unrelated work, secrets, local state, generated outputs that should not be tracked, and accidental files. If the repository intentionally tracks generated artifacts, verify they were produced from the correct sources.
 - Run the applicable checks and report skipped or failed checks honestly. Check required author identity, signing, hooks, and commit format; do not change global Git settings without permission.
-- Do not create a commit unless requested or explicitly authorized by repository policy and user instruction. After a commit, verify the commit and working-tree state. Pushing requires separate authorization under the repo's workflow.
+- Do not create a commit unless the user approves the proposal or has already explicitly authorized that action, and repository policy permits it. After a commit, verify the commit and working-tree state. A combined commit-and-push offer may be approved together; otherwise obtain separate authorization to push.
 
 ## Commit messages
 
