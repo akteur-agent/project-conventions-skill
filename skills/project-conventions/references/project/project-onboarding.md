@@ -29,10 +29,13 @@ Ask only about unknowns that could materially change the solution, create risk, 
 
 Do not ask every question in every task. A small, well-specified bug fix may need no questions; a new system or consequential migration may need several.
 
+When the prompt and repository do not establish a detail needed to implement the request, ask a focused question if different reasonable answers would materially change behavior, scope, compatibility, or expected output. If the choice is low-impact and reversible, state a reasonable assumption and proceed rather than blocking on clarification.
+
 ## 3. Ask efficiently
 
 - Ask concise, concrete questions in one grouped turn when possible. Prioritize questions whose answers change the design or safety of the work.
 - Do not ask for information already present in the prompt, repository, or verified environment.
+- Ask about ambiguous requirements and implementation choices, not only high-risk decisions. Prefer the smallest question that distinguishes between materially different interpretations.
 - Separate blocking decisions from preferences. If a preference is non-blocking, propose a reversible default and label it as an assumption.
 - Ask rather than assume when choices affect security, privacy, data loss, compatibility, significant cost, licensing, external publication, or irreversible actions.
 - If the user says to proceed without questions, use the least surprising, lowest-risk option consistent with the repository and make remaining assumptions explicit.
