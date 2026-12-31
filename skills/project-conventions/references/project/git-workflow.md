@@ -8,6 +8,8 @@ Read when inspecting repository state, creating branches, staging, committing, o
 - Treat existing staged, unstaged, and untracked files as user work. Preserve them; do not discard, overwrite, or include them without understanding ownership and intent.
 - Check worktree, submodule, nested repository, and monorepo boundaries so commands and file changes target the intended project.
 - Follow existing branch, review, and commit policy. Do not assume branch names or direct-commit/pull-request practices.
+- When a project intentionally maintains long-lived `main` and `dev` branches, document their roles and merge release changes from `main` back into `dev` after a milestone release. This keeps version bumps, changelog updates, and release fixes from drifting out of the development branch. Do not apply this to trunk-based or other branch models.
+- Contributors, including outside contributors, should target the repository's documented integration branch. Do not assume pull requests target `main` or `dev`; check contribution guidance and existing project policy.
 
 ## Safe operations
 
