@@ -4,9 +4,9 @@ General-purpose software project guidance packaged as an [Agent Skills](https://
 
 ## Install in Claude Code
 
-This GitHub repository contains both the marketplace catalog and the plugin at its root. Review the repository and plugin source before installing. In a Claude Code session, open `/plugin`, go to the **Marketplaces** tab, choose **Add marketplace**, select GitHub, and enter `dablincx/project-conventions-skill`. Confirm any marketplace trust prompt after reviewing the source.
+This repository hosts the marketplace catalog. Its plugin entry points to this GitHub repository as an external plugin source so Claude Desktop and the Claude Code CLI sync/install paths can both resolve it. Review the repository and plugin source before installing. In Claude Code, open `/plugin`, go to the **Marketplaces** tab, choose **Add marketplace**, select GitHub, and enter `dablincx/project-conventions-skill`. Confirm any marketplace trust prompt after reviewing the source.
 
-After adding the marketplace, install **Project Conventions** from the **Discover** tab. In current Claude Code versions, you can also add the marketplace and install the plugin in one step from a session:
+After adding the marketplace, install **Project Conventions** from the **Discover** tab. In Claude Code sessions that support the marketplace flag, add the marketplace and install the plugin in one step:
 
 ```text
 /plugin install project-conventions --marketplace dablincx/project-conventions-skill
@@ -18,6 +18,8 @@ From a terminal, add the GitHub repository as a marketplace and install the plug
 claude plugin marketplace add dablincx/project-conventions-skill
 claude plugin install project-conventions@project-conventions-marketplace
 ```
+
+In Claude Desktop, add the marketplace from its GitHub owner/repository in **Customize → Plugins → Add → Add marketplace**, then sync. The marketplace name used in Claude Code is `project-conventions-marketplace`.
 
 For a repository-shared installation, add `--scope project` to the install command and commit the resulting `.claude/settings.json` only if you want the plugin enabled for collaborators. Each collaborator must still add the marketplace and install the plugin on their own machine.
 

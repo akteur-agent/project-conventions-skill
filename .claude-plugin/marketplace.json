@@ -8,7 +8,10 @@
   "plugins": [
     {
       "name": "project-conventions",
-      "source": ".",
+      "source": {
+        "source": "github",
+        "repo": "dablincx/project-conventions-skill"
+      },
       "description": "General software project guidance for onboarding, Git, engineering, applications, integrations, operations, and releases.",
       "author": {
         "name": "dablincx",
