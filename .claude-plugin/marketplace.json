@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "project-conventions-marketplace",
+  "description": "Portable software project conventions for compatible coding agents.",
+  "owner": {
+    "name": "Project Conventions Maintainers"
+  },
+  "plugins": [
+    {
+      "name": "project-conventions",
+      "source": ".",
+      "description": "General software project conventions covering setup, implementation, security, operations, and releases.",
+      "category": "development"
+    }
+  ]
+}
