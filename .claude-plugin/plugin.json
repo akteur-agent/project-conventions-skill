@@ -3,6 +3,10 @@
   "displayName": "Project Conventions",
   "version": "1.0.0",
   "description": "Portable software project conventions covering setup, implementation, security, releases, and operations.",
+  "author": {
+    "name": "dablincx",
+    "url": "https://github.com/dablincx/project-conventions-skill"
+  },
   "license": "CC-BY-SA-4.0",
   "keywords": ["conventions", "software-development", "project-setup", "security", "releases"]
 }

@@ -10,6 +10,10 @@
       "name": "project-conventions",
       "source": ".",
       "description": "General software project conventions covering setup, implementation, security, operations, and releases.",
+      "author": {
+        "name": "dablincx",
+        "url": "https://github.com/dablincx/project-conventions-skill"
+      },
       "category": "development"
     }
   ]
