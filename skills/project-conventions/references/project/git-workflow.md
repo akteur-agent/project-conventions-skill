@@ -43,7 +43,17 @@ Common types include `feat`, `fix`, `docs`, `refactor`, `test`, `build`, `ci`, `
 - Make the summary concise and meaningful outside the immediate task context. Follow project casing, punctuation, and length rules.
 - Use scope only when it clarifies the affected area. Keep commits logically focused when practical.
 - Mark breaking changes only when a documented contract changes, and explain migration steps in a `BREAKING CHANGE:` footer or the repository's equivalent.
-- Avoid secrets, private session identifiers, and confidential data in messages. Follow the project's AI attribution policy.
+- Avoid secrets, private session identifiers, and confidential data in messages. Follow the project's [AI attribution](#ai-attribution) policy.
 - If changelog automation parses commits, inspect its configuration; valid syntax may still be omitted or grouped unexpectedly.
 
 Commit types do not inherently prescribe version increments. That mapping belongs to the project's release policy.
+
+## AI attribution
+
+Many agent harnesses add text to commits, pull requests, issues, and comments, such as `Co-Authored-By` trailers, "Generated with" lines, or links to the session.
+
+- Treat session links and session, conversation, or run identifiers as private. Leave them out even when the harness adds them by default, unless the user explicitly wants them.
+- If the harness adds attribution and neither the user nor the repository has settled it, ask once before the first commit or pull request: keep it, keep it without session details, or remove it. Record the answer where it will be found again, such as the repository's agent instructions.
+- Do not remove a disclosure that the target repository requires.
+- After publishing, check the resulting commit messages and pull request text. Tools and proxies can add attribution after the text was written; report what cannot be removed.
+- If an identifier was already published, tell the user. Removing it from commits means rewriting history, which needs their approval, and the host may keep old commits and edit history available.

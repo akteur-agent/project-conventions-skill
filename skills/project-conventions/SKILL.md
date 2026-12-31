@@ -76,6 +76,7 @@ Never add per-project entries here.
 
 - Do not commit secrets, credentials, private personal information, or confidential operational details. Use approved secret management and clearly fake placeholders in examples.
 - Whether a hostname, provider, person's name, or other detail is sensitive depends on context and publication policy; do not assume every such value is public-safe or secret by definition.
+- Keep agent session links and identifiers out of commits, pull requests, issues, and comments, even when the harness adds them by default. If the harness adds other AI attribution, ask the user once whether to keep it; see [Git workflow](references/project/git-workflow.md#ai-attribution).
 - Before publishing a repository that was private, review its current files and relevant history for secrets and confidential information. Revoke or rotate any exposed secret; removing it from the latest tree is not enough.
 
 Git workflows, commit conventions, and repository structure are covered in [project/git-workflow.md](references/project/git-workflow.md) and [project/repository-structure.md](references/project/repository-structure.md). Do not commit, push, rebase, tag, publish, or deploy merely because a task appears complete. Follow repository policy and obtain authorization for consequential actions.

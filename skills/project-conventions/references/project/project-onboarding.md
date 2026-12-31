@@ -25,6 +25,7 @@ Ask only about unknowns that could materially change the solution, create risk, 
 - Existing or preferred architecture, integrations, package manager, and operational constraints.
 - Tests, validation, performance, accessibility, localization, or reliability expectations.
 - Approval boundaries for destructive operations, Git history changes, external communication, publication, release, or deployment.
+- AI attribution in commits and pull requests, if the agent's harness adds it; see [Git workflow](git-workflow.md#ai-attribution).
 - Licensing, ownership, contribution, support, and maintenance expectations when establishing a new project.
 
 Do not ask every question in every task. A small, well-specified bug fix may need no questions; a new system or consequential migration may need several.
