@@ -2,16 +2,13 @@
 name: project-conventions
 description: "General software project conventions for repository structure, Git workflows, commits, changelogs, releases, implementation, security, money, bots and MCP, websites, Docker, and testing. Use when starting or changing a software project; inspect and follow its existing instructions before applying these defaults."
 license: CC-BY-SA-4.0
-version: "1.0.0"
-metadata:
-  hermes:
-    tags: [software, development, project-conventions]
-    category: development
 ---
 
 # Project conventions
 
 General-purpose baseline for software projects, not a mandatory template. Instructions and policies in the target repository (such as `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING.md`, or existing build and release workflows) take precedence where they apply. Inspect the repository before advising or changing it. Do not retrofit an established project to match these preferences unless the user asks.
+
+Tags: software, development, project conventions.
 
 Apply only guidance that fits the project, its users, risk, lifecycle, platform, and team. Ask when a choice materially changes scope, compatibility, cost, data handling, or operational risk.
 
